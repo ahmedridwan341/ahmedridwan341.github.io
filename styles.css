@@ -1,0 +1,128 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+    width: 30%;
+    background: #003366; /* Dark blue like example */
+    color: white;
+    padding: 20px;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.sidebar h1 {
+    font-size: 2em;
+    margin-bottom: 0;
+}
+
+.sidebar h2 {
+    font-size: 1.2em;
+    margin-top: 0;
+    color: #b3d9ff;
+}
+
+.sidebar p {
+    font-size: 0.9em;
+    margin-bottom: 20px;
+}
+
+.sidebar h3 {
+    color: #fff;
+    border-bottom: 1px solid #b3d9ff;
+    padding-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 5px;
+    font-size: 0.85em;
+}
+
+.sidebar h4 {
+    color: #b3d9ff;
+    margin: 10px 0 5px 0;
+}
+
+.sidebar a {
+    color: #b3d9ff;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+.main {
+    width: 70%;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.main h3 {
+    color: #003366;
+    border-bottom: 2px solid #003366;
+    padding-bottom: 5px;
+}
+
+.job, .entry {
+    margin-bottom: 20px;
+}
+
+.job h4, .entry h4 {
+    margin: 0;
+    color: #003366;
+}
+
+.date {
+    float: right;
+    color: #666;
+    font-weight: bold;
+}
+
+.job h4 span, .entry h4 span {
+    font-weight: normal;
+    color: #666;
+}
+
+.main ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.main li {
+    margin-bottom: 5px;
+}
+
+.publications em {
+    color: #003366;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar, .main {
+        width: 100%;
+    }
+    .sidebar {
+        height: auto;
+    }
+}
